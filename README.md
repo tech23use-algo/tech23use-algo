@@ -1,16 +1,25 @@
-## Hi there 👋
+## Hi there, I am Paras Shelar -- learning JavaScript by building small projects.
 
-<!--
-**tech23use-algo/tech23use-algo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
+- I’m currently learning:
+  - DOM Manipulation
+  - JS fundamentals
+  - Basic algorithms
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Featured Projects:
+  - [Random background color changer](https://github.com/tech23use-algo/random-background-color-changer): Randomly changes the color of the background at specific time intervals.
+
+  - [BMI calculator](https://github.com/tech23use-algo/BMI-calculator): Calculates the BMI using height and weight.
+ 
+  - [Guess the number](https://github.com/tech23use-algo/guess-the-number): Lets the user to guess a randomly generated number between 1 and 100 in 10 attempts.
+ 
+- Tech Stack/Tools:
+  - HTML
+  - CSS
+  - JavaScript
+
+ - Goal:
+   - Currently working towards building projects and learning through them.
+
+ - Reach Me:
+   - Email: tech23use@gmail.com 
