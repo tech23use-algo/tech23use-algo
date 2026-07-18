@@ -7,7 +7,7 @@
   - Basic algorithms
 
 - Featured Projects:
-  - [Random background color changer](https://github.com/tech23use-algo/random-background-color-changer) : Randomly changes the color of the background at specific time intervals.
+  - [Weather App](https://github.com/tech23use-algo/Weather-App) : Weather App showing the weather of a city using OpenWeatherMap.
 
   - [BMI calculator](https://github.com/tech23use-algo/BMI-calculator) : Calculates the BMI using height and weight.
  
