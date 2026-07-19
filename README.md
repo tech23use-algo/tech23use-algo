@@ -19,6 +19,8 @@
   - HTML
   - CSS
   - JavaScript
+  - Git
+  - GitHub
 
  - Goal:
    - Currently working towards building projects and learning through them.
