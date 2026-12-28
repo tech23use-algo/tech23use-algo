@@ -18,7 +18,6 @@
 ## 👨‍💻 About Me
 
 * 🎓 Engineering student passionate about **software development**
-* 🌱 Currently learning **React and Java**
 * 💻 Interested in **Full-Stack Web Development**
 * 🤖 Exploring ways to integrate **AI into web applications**
 * 🧠 Working towards improving my **DSA and problem-solving skills**
@@ -147,7 +146,5 @@ A simple digital clock created to practice JavaScript DOM manipulation and timin
 
 ---
 
-<p align="center">
-  <i>💡 Learning, building, and improving one project at a time.</i>
-</p>
+
 
