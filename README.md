@@ -39,7 +39,7 @@
     <img src="https://skillicons.dev/icons?i=javascript" height="45" alt="JavaScript"/>
   </a>
   <a href="https://react.dev/">
-    <img src="https://skillicons.dev/icons?i=react" height="45" alt="React"/>
+    <img src="https://skillicons.dev/icons?i=angular" height="45" alt="Angular"/>
   </a>
   <a href="https://www.java.com/">
     <img src="https://skillicons.dev/icons?i=java" height="45" alt="Java"/>
